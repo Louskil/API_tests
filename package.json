@@ -1,0 +1,23 @@
+{
+  "name": "api_tests",
+  "version": "1.0.0",
+  "description": "Api testing for lab 6",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --verbose",
+    "test:users": "jest tests/users.test.js --verbose",
+    "test:posts": "jest tests/posts.test.js --verbose",
+    "test:watch": "jest --watch"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.4"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testTimeout": 10000
+  }
+}
